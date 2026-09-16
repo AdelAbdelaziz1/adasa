@@ -1,0 +1,146 @@
+@import url("https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap");
+@import "tailwindcss";
+@import "@fortawesome/fontawesome-free/css/all.min.css";
+
+@theme {
+  --font-sans: "Tajawal", system-ui, -apple-system, sans-serif;
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+@utility btn-primary {
+  @apply inline-flex items-center justify-center cursor-pointer text-white rounded-full transition-all duration-300 px-8 py-4 font-semibold;
+  background: linear-gradient(135deg, #f97316, #ea580c);
+
+  &:hover {
+    transform: translateY(-2px);
+  }
+}
+
+@utility section-label {
+  @apply inline-flex items-center gap-2 mb-6 px-4 py-2 text-sm font-medium rounded-full;
+  color: #f97316;
+  background: #f973161a;
+  border: 1px solid #f973164d;
+  &:before {
+    content: "";
+    height: calc(var(--spacing) * 1.5);
+    width: calc(var(--spacing) * 1.5);
+    background: #f97316;
+    border-radius: 3.40282e38px;
+    animation: 2s infinite pulse;
+  }
+}
+
+@utility gradient-text {
+  -webkit-text-fill-color: transparent;
+  background: linear-gradient(135deg, #f97316, #fbbf24);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+@utility btn-secondary {
+  color: #fff;
+  cursor: pointer;
+  padding-inline: calc(var(--spacing) * 8);
+  padding-block: calc(var(--spacing) * 4);
+  --tw-font-weight: var(--font-weight-semibold);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-white);
+  transition-property: all;
+  transition-timing-function: var(
+    --tw-ease,
+    var(--default-transition-timing-function)
+  );
+  transition-duration: var(--tw-duration, var(--default-transition-duration));
+  --tw-duration: 0.3s;
+  background-color: transparent;
+  border: 1px solid #333;
+  border-radius: 3.40282e38px;
+  justify-content: center;
+  align-items: center;
+  transition-duration: 0.3s;
+  display: inline-flex;
+  &:hover {
+    color: #f97316;
+    border-color: #f97316;
+    background-color: rgba(249, 115, 22, 0.1);
+  }
+}
+
+@utility glass-card {
+  border-radius: var(--radius-3xl);
+  -webkit-backdrop-filter: blur(20px);
+  background: #161616cc;
+  border: 1px solid #262626;
+}
+
+@utility section-title {
+  font-size: var(--text-3xl);
+  line-height: var(--leading-tight);
+  --tw-font-weight: var(--font-weight-bold);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-white);
+
+  @media (min-width: 48rem) {
+    font-size: var(--text-4xl);
+  }
+
+  @media (min-width: 64rem) {
+    font-size: var(--text-6xl);
+  }
+}
+
+@utility section-subtitle {
+  margin-top: calc(var(--spacing) * 4);
+  font-size: var(--text-lg);
+  line-height: var(--tw-leading, var(--text-lg--line-height));
+  --tw-leading: var(--leading-relaxed);
+  line-height: var(--leading-relaxed);
+  color: var(--color-neutral-400);
+}
+
+@utility card {
+  border-radius: var(--radius-3xl);
+  transition-property: all;
+  transition-timing-function: var(
+    --tw-ease,
+    var(--default-transition-timing-function)
+  );
+  transition-duration: var(--tw-duration, var(--default-transition-duration));
+  --tw-duration: 0.5s;
+  background: #161616;
+  border: 1px solid #262626;
+  transition-duration: 0.5s;
+  overflow: hidden;
+}
+
+@utility input-dark {
+  transition-property: all;
+  transition-timing-function: var(
+    --tw-ease,
+    var(--default-transition-timing-function)
+  );
+  transition-duration: var(--tw-duration, var(--default-transition-duration));
+  --tw-duration: 0.3s;
+  --tw-outline-style: none;
+  background: #161616;
+  border: 1px solid #262626;
+  outline-style: none;
+
+  border-radius: var(--radius-xl);
+  width: 100%;
+  color: var(--color-white);
+
+  padding-inline: calc(var(--spacing) * 4);
+  padding-block: calc(var(--spacing) * 3);
+  font-size: 0.875rem;
+
+  @variant md {
+    padding-inline: calc(var(--spacing) * 5);
+    padding-block: calc(var(--spacing) * 4);
+    font-size: 1rem;
+  }
+}
