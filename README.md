@@ -1,18 +1,20 @@
-# React + Vite
+# Adasa
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An Arabic-first photography blog, built right-to-left: a home page with a hero, featured and latest article feeds, a category index, a single-article page, an about page and a newsletter section.
 
-Currently, two official plugins are available:
+**Live demo:** https://adasa-psi-adelabdelaziz1.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**Stack:** React 19, Vite, JavaScript (JSX), Tailwind CSS 4, React Router, Font Awesome.
 
-## React Compiler
+## Run locally
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+npm install
+npm run dev
+```
 
-## Expanding the ESLint configuration
+Open the URL Vite prints, http://localhost:5173 by default. `npm run build` writes a production build to `dist/`.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-"# Adel-Abdelaziz-Mon-Thu-07_30-10_30-Online-Assignment14-01017618620" 
-"# Adel-Abdelaziz-Mon-Thu-07_30-10_30-Online-Assignment14-01017618620" 
+## Notes
+
+No environment variables are needed. The article content is sample data defined in `src/App.jsx`, and every page is laid out right-to-left (`dir="rtl"`) with the Tajawal font.
